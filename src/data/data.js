@@ -7,7 +7,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/raj-verma",
   github: "https://github.com/vermaraj14",
   leetcode: "https://leetcode.com/u/vermaraj14",
-  resume: "/resume.pdf", // Link to your local resume PDF
+  resume: "/resume.png", // Link to your local resume image
 };
 
 export const aboutMe = {
